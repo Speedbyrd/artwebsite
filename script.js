@@ -102,10 +102,29 @@ function show(){
 
   if (!w) return;
 
-  $('full').src = w.image;$('full').alt=w.alt || w.title || 'Artwork';
+  const img = $('full')
+
+  // display thumbnail while loading full res img
+  img.src = w.thumb || w.image;
+  img.alt =w.alt || w.title || 'Artwork';
+  
+  const fullRes = new Image();
+
+  fullRes.onload = () => {
+    // make sure still on this image
+    if (visible[current] === w) {
+      img.src = fullRes.src;
+    }
+  };
+
+  fullRes.src = w.image;
+
+  // $('full').src = w.image;
+  // $('full').alt=w.alt || w.title || 'Artwork';
   $('title').textContent = w.title || 'UNTITLED';
   $('details').textContent = [w.date,...(w.tags || [])].filter(Boolean).join(' / ');
-  $('description').innerHTML = w.description || '';$('prev').disabled=visible.length<2;
+  $('description').innerHTML = w.description || '';
+  $('prev').disabled=visible.length<2;
   $('next').disabled=visible.length<2;
 }
 
