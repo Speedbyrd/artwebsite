@@ -23,17 +23,17 @@ function render() {
   $('gallery').replaceChildren();
 
 
-  pageWorks.forEach((w,i) => {
+  pageWorks.forEach((w, i) => {
     const button = document.createElement('button'); 
     button.className='work';
 
     const img = document.createElement('img'); 
     img.src = w.thumb || w.image;
     img.alt = w.alt || w.title || 'Artwork'; 
-    img.loading ='lazy';
+    img.loading = 'lazy';
 
     const meta = document.createElement('span'); 
-    meta.className='meta';
+    meta.className = 'meta';
 
     const title = document.createElement('span'); 
     title.textContent = w.title || 'UNTITLED';
@@ -43,7 +43,7 @@ function render() {
 
     meta.append(title,date); 
     button.append(img,meta); 
-    button.addEventListener('click',()=>{
+    button.addEventListener('click', () => {
         current= start + i ;
         show();
         viewer.showModal();
@@ -52,9 +52,11 @@ function render() {
     $('gallery').append(button);
   });
 
-  $('count').textContent=`${visible.length} / ${works.length} WORKS`;
+  // $('count').textContent = `${visible.length} / ${works.length} WORKS`;
+  $('count').textContent = `${start+1} - ${Math.min(start + PAGE_SIZE, visible.length)} OF ${visible.length} WORKS`;
 
-  $('status').textContent=visible.length?'': 'No works found.';
+
+  $('status').textContent = visible.length?'': 'No works found.';
 
   renderPagination(totalPages);
 }
