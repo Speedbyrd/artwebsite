@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ART / Gallery</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <div class="smol">VAKKARIYA</div>
+    <h1>art
+        <!-- <span>.</span> -->
+    </h1>
+    <p>
+        My art.
+    </p>
+    <nav class="site-nav">
+        <a href="./index.html">GALLERY</a>
+        <a href="./faqs.html">FAQS</a>
+    </nav>
+</header>
+
+<main>
+    <section class="toolbar" aria-label="Gallery filters">
+        <div>
+            <label for="search">SEARCH</label>
+            <input id="search" type="search" placeholder="Title, year, tag…">
+        </div>
+        <div>
+            <label for="tag">FILTER</label>
+            <select id="tag">
+                <option value="">All works</option>
+            </select>
+        </div>
+        <p id="count" aria-live="polite"></p>
+    </section>
+
+    <section id="gallery" aria-label="Artwork gallery"></section>
+    <nav id="pagination" aria-label="Gallery pages"></nav>
+    <p id="status" role="status">Loading archive…</p>
+</main>
+
+<!-- <footer>ALL WORK BY VAKKARIYA</footer> -->
+<dialog id="viewer">
+    <button id="close" aria-label="Close artwork">
+        <svg width="24" height="24" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 6L18 18M18 6L6 18"/>
+        </svg>
+    </button>
+    <button id="prev" aria-label="Previous artwork">
+        <svg width="24" height="24" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M15 6L9 12L15 18"/>
+        </svg>
+        
+    </button>
+    <figure>
+        <img id="full" alt="">
+        <figcaption>
+            <h2 id="title"></h2>
+            <p id="details"></p>
+            <p id="description"></p>
+        </figcaption>
+    </figure>
+    <button id="next" aria-label="Next artwork">
+        <svg width="24" height="24" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 6L15 12L9 18"/>
+        </svg>
+    </button>
+</dialog>
+
+
+</body>
+</html>
