@@ -15,6 +15,7 @@
         "tags": [
             "football"
         ],
+        "description": "Process interrupted several times by reading old <i>Marca</i> articles. This fact gets significantly worse when you realize I cannot read Spanish.",
         "thumb": "thumbnails/4d74fd38378ca21e.webp"
     },
     {
@@ -33,6 +34,7 @@
         "tags": [
             "football"
         ],
+        "description": "Can confirm the reference photo was not this dramatic. It was just Iker Casillas and David Beckham doing their, uh, thing during training. Not sure why my study ended up looking like the Third Impact?",
         "thumb": "thumbnails/2ffe771a4e47e0cc.webp"
     },
     {
@@ -81,7 +83,7 @@
         "tags": [
             "football"
         ],
-        "description": "Inspired by the famous umbrella meme.",
+        "description": "Inspired by the famous umbrella meme. And uh, well, 'Your Friend Steve'.",
         "thumb": "thumbnails/e1e5c027f547988d.webp"
     },
     {
@@ -91,6 +93,7 @@
         "tags": [
             "hollowknight"
         ],
+        "description": "'SHAW!!' \n'...'",
         "thumb": "thumbnails/abea43a2bf3aee8e.webp"
     },
     {
@@ -162,6 +165,16 @@
         "thumb": "thumbnails/a6861a168afcee98.webp"
     },
     {
+        "title": "film scene studies",
+        "image": "https://www.dropbox.com/scl/fi/dbqscnbrcb6gnj6a3zkbz/film-scene-studies.png?rlkey=k326n1ddgqb1rjtgukrxocdhp&st=y03cm9os&raw=1",
+        "date": "2025",
+        "tags": [
+            "misc"
+        ],
+        "description": "Vasily Livanov as Sherlock Holmes and Vitaly Solomin as Dr. Watson in <i>The King of Blackmail</i>",
+        "thumb": "thumbnails/2fcfbca41e384a7e.webp"
+    },
+    {
         "title": "portrait studies",
         "image": "https://www.dropbox.com/scl/fi/jii2qjspbclkcms97dwb9/portrait-studies.JPG?rlkey=6xw8ns4gf2ye0266vq91duhhj&raw=1",
         "date": "2025",
@@ -202,33 +215,6 @@
         "thumb": "thumbnails/277a3cf9733126a9.webp"
     },
     {
-        "title": "Fontaine Figure Skating AU - 3",
-        "image": "https://www.dropbox.com/scl/fi/13cqz5runwd0zjr981oqb/Fontaine-Figure-Skating-AU-3.png?rlkey=8dc2g5017jg5cxqofhbq79zhh&raw=1",
-        "date": "2024",
-        "tags": [
-            "genshin"
-        ],
-        "thumb": "thumbnails/17c978b7bf85cd8f.webp"
-    },
-    {
-        "title": "Fontaine Figure Skating AU - 2",
-        "image": "https://www.dropbox.com/scl/fi/jslfossti8he6cm139fyh/Fontaine-Figure-Skating-AU-2.png?rlkey=54us1iqffkz7428rokrpadcb9&raw=1",
-        "date": "2024",
-        "tags": [
-            "genshin"
-        ],
-        "thumb": "thumbnails/252c4cd7c5c21626.webp"
-    },
-    {
-        "title": "Fontaine Figure Skating AU - 1",
-        "image": "https://www.dropbox.com/scl/fi/yczb4fkl0iv3gh7fjwmua/Fontaine-Figure-Skating-AU-1.png?rlkey=8cs8kusf5eu7em5fzbx25p1a0&raw=1",
-        "date": "2024",
-        "tags": [
-            "genshin"
-        ],
-        "thumb": "thumbnails/f5f0d50a52833a8d.webp"
-    },
-    {
         "title": "free as a bird",
         "image": "https://www.dropbox.com/scl/fi/fk761c7yftats3hnt7zqw/free-as-a-bird.png?rlkey=4oao6e2v4orhskbdrfa7aju79&raw=1",
         "date": "2024",
@@ -247,12 +233,23 @@
         "thumb": "thumbnails/c935559fd44342c0.webp"
     },
     {
+        "title": "Identity V skin concepts",
+        "image": "https://www.dropbox.com/scl/fi/u4ui5vyhuqu1fdgtm830b/idv-skins.PNG?rlkey=lerldh4ohamcifj3ds0auk7i2&st=pquqorr2&raw=1",
+        "date": "2024",
+        "tags": [
+            "misc"
+        ],
+        "description": "Because we agreed that Jack should carry an AK-47. That's it. That's literally it.",
+        "thumb": "thumbnails/a1bf8c971a785dcf.webp"
+    },
+    {
         "title": "who tells your story",
         "image": "https://www.dropbox.com/scl/fi/co2vya0yoluhwoosk3ocw/who-tells-your-story.PNG?rlkey=b39w4ojnefb0t07iho843ls90&raw=1",
         "date": "2024",
         "tags": [
             "misc"
         ],
+        "description": "ELIZA!!",
         "thumb": "thumbnails/a0fd5bb058591687.webp"
     },
     {
@@ -280,8 +277,45 @@
         "tags": [
             "genshin"
         ],
-        "description": "Neuvillette and Zhongli",
+        "description": "Neuvillette and Zhongli. For the year of the dragon :>",
         "thumb": "thumbnails/57a5c6b226dcc684.webp"
+    },
+    {
+        "title": "l'etranger",
+        "image": "https://www.dropbox.com/scl/fi/2r70f3hhxt2yvh2e8rt5o/the-stranger.jpg?rlkey=n1xxuo3i42sxcyavf7zuexndk&st=tll68tz8&raw=1",
+        "date": "2023",
+        "tags": [
+            "genshin"
+        ],
+        "thumb": "thumbnails/905ae52e046cf392.webp"
+    },
+    {
+        "title": "Fontaine Figure Skating AU - 3",
+        "image": "https://www.dropbox.com/scl/fi/13cqz5runwd0zjr981oqb/Fontaine-Figure-Skating-AU-3.png?rlkey=8dc2g5017jg5cxqofhbq79zhh&raw=1",
+        "date": "2023",
+        "tags": [
+            "genshin"
+        ],
+        "thumb": "thumbnails/17c978b7bf85cd8f.webp"
+    },
+    {
+        "title": "Fontaine Figure Skating AU - 2",
+        "image": "https://www.dropbox.com/scl/fi/jslfossti8he6cm139fyh/Fontaine-Figure-Skating-AU-2.png?rlkey=54us1iqffkz7428rokrpadcb9&raw=1",
+        "date": "2023",
+        "tags": [
+            "genshin"
+        ],
+        "thumb": "thumbnails/252c4cd7c5c21626.webp"
+    },
+    {
+        "title": "Fontaine Figure Skating AU - 1",
+        "image": "https://www.dropbox.com/scl/fi/yczb4fkl0iv3gh7fjwmua/Fontaine-Figure-Skating-AU-1.png?rlkey=8cs8kusf5eu7em5fzbx25p1a0&raw=1",
+        "date": "2023",
+        "tags": [
+            "genshin"
+        ],
+        "description": "Decided one day that I wanted to see Neuvillette figure skating. So now we have Neuvillette figure skating.",
+        "thumb": "thumbnails/f5f0d50a52833a8d.webp"
     },
     {
         "title": "The Cranes Are Flying",
@@ -314,13 +348,23 @@
         "thumb": "thumbnails/9917fb2d2839f771.webp"
     },
     {
+        "title": "the fourth doctor",
+        "image": "https://www.dropbox.com/scl/fi/l6b1k1wvriw7hp7difh8d/the-fourth-doctor.png?rlkey=e6bb5u5uggmdc7j5670u2ngmk&st=aci4wi0m&raw=1",
+        "date": "2023",
+        "tags": [
+            "misc"
+        ],
+        "description": "Acrylic on paper. Man the caption is so frickin Genshin coded.",
+        "thumb": "thumbnails/34651798e008c439.webp"
+    },
+    {
         "title": "The Tempest",
         "image": "https://www.dropbox.com/scl/fi/u2y5ppuupbuz5015m9dnl/The-Tempest.png?rlkey=u22idfal2sc9r02bdsh8ik6o2&raw=1",
         "date": "2023",
         "tags": [
             "misc"
         ],
-        "description": "For a class project.",
+        "description": "For a class project on Shakespeare's <i>The Tempest</i>. It's Ariel in the front and Prospero in the back.",
         "thumb": "thumbnails/6316681413554dea.webp"
     },
     {
@@ -438,12 +482,23 @@
         "thumb": "thumbnails/e8c871011537a955.webp"
     },
     {
+        "title": "The Dawns Here Are Quiet",
+        "image": "https://www.dropbox.com/scl/fi/uybdm5i2h51wgu2jvytmv/The-Dawns-Here-Are-Quiet.jpg?rlkey=0ekv34604zwjoixejfozi4svv&st=6lt8f4xm&raw=1",
+        "date": "2022",
+        "tags": [
+            "misc"
+        ],
+        "description": "Acrylic on canvas. A highly ambitious idea that I did not have the skill to do justice to.",
+        "thumb": "thumbnails/e824934d70c2527b.webp"
+    },
+    {
         "title": "Rex Lapis",
         "image": "https://www.dropbox.com/scl/fi/btug9aw2komqj61mdlap1/Rex-Lapis.JPG?rlkey=x0e4bb94jzchq8pu328ffgyxe&raw=1",
         "date": "2022",
         "tags": [
             "genshin"
         ],
+        "description": "I WILL HAVE ORDERRRRR",
         "thumb": "thumbnails/29d9719e24b98385.webp"
     },
     {
@@ -463,7 +518,7 @@
         "tags": [
             "misc"
         ],
-        "description": "Based on the novel <i>Balzac and the Little Chinese Seamstress</i>.",
+        "description": "Illustration for the novel <i>Balzac and the Little Chinese Seamstress</i>.",
         "thumb": "thumbnails/39b274925cffb480.webp"
     },
     {
@@ -496,6 +551,26 @@
         "thumb": "thumbnails/5546c5dbcbfcd549.webp"
     },
     {
+        "title": "Brothers",
+        "image": "https://www.dropbox.com/scl/fi/cwbveqwy0njzvqpg6h6up/Brothers.JPG?rlkey=4hh1tktyf88xcz7nbrmynmm8d&st=c913vwhf&raw=1",
+        "date": "2020",
+        "tags": [
+            "identityv"
+        ],
+        "description": "Three Wu Chang skins.",
+        "thumb": "thumbnails/2eb2af388ee89770.webp"
+    },
+    {
+        "title": "George Michael",
+        "image": "https://www.dropbox.com/scl/fi/pk19n1ygz5620wvzxa312/George-Michael.JPG?rlkey=2ru716ln3w12711oywpars1x2&st=hfmhxpwi&raw=1",
+        "date": "2020",
+        "tags": [
+            "misc"
+        ],
+        "description": "Gift to my mum :>",
+        "thumb": "thumbnails/a10da607b98b9fad.webp"
+    },
+    {
         "title": "don't be sad",
         "image": "https://www.dropbox.com/scl/fi/nkiaofw64y4rxuyn1v1su/don-t-be-sad.JPG?rlkey=vc1jjp01wjprp42mupe7bslzg&raw=1",
         "date": "2020",
@@ -503,6 +578,16 @@
             "identityv"
         ],
         "thumb": "thumbnails/bd94a6073abe64f4.webp"
+    },
+    {
+        "title": "in the night",
+        "image": "https://www.dropbox.com/scl/fi/muhi0h7xjt6dp14ptsjha/in-the-night.JPG?rlkey=65bk0q7memwat2w9kfwuuwte0&st=iadqzovp&raw=1",
+        "date": "2020",
+        "tags": [
+            "identityv"
+        ],
+        "description": "Wu Chang's Divine skin",
+        "thumb": "thumbnails/4d5a88beb5554dea.webp"
     },
     {
         "title": "shine on",
